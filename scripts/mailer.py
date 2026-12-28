@@ -31,7 +31,7 @@ CANDIDATE_EMAIL = os.environ.get("CANDIDATE_EMAIL", "erickjhonatanmoreira@gmail.
 # Vagas com contact_email continuam sendo enviadas direto pro recrutador.
 SEND_SELF_NOTIFICATIONS = os.environ.get("SEND_SELF_NOTIFICATIONS", "true").lower() in ("true", "1", "yes")
 
-DASHBOARD_URL = os.environ.get("DASHBOARD_URL", "https://erickmain.github.io/radar/")
+DASHBOARD_URL = os.environ.get("DASHBOARD_URL", "https://erickjmoreira.github.io/radar/")
 
 
 def load_sent_history() -> dict:

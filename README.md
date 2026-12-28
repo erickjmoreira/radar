@@ -34,7 +34,7 @@ job-radar/
 ### 1. Fork / clone o repositório
 
 ```bash
-git clone https://github.com/ErickMain/radar.git
+git clone https://github.com/erickjmoreira/radar.git
 cd radar
 ```
 
@@ -66,7 +66,7 @@ Vá em **Settings → Secrets and variables → Actions → New repository secre
 Em `docs/index.html`, as constantes no topo do `<script>` já apontam para este fork:
 
 ```js
-const GITHUB_OWNER = 'ErickMain';
+const GITHUB_OWNER = 'erickjmoreira';
 const GITHUB_REPO  = 'radar';
 ```
 
