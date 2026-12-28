@@ -12,6 +12,16 @@
       ],
       "jobs": [
         {
+          "id": "411e5161097b1be4",
+          "title": "Analista de Redes Junior",
+          "company": "IT-ONE",
+          "url": "https://br.linkedin.com/jobs/view/analista-de-redes-junior-at-it-one-information-technology-4504546536",
+          "score": 76,
+          "fit_level": "alto",
+          "found_at": "2026-12-28T21:16:28.225812+00:00",
+          "inferred": true
+        },
+        {
           "id": "17390845cdc0c83b",
           "title": "Operador de Suporte - NOC | Noturno - 12x36",
           "company": "IT-ONE",
@@ -42,9 +52,9 @@
         }
       ],
       "first_seen": "2026-10-26T17:06:33.942252+00:00",
-      "last_seen": "2026-12-12T03:54:46.981023+00:00",
+      "last_seen": "2026-12-28T21:18:25.657140+00:00",
       "message": "Obrigado por aceitar! A vaga de Operador de Suporte - NOC combina com minha prática em troubleshooting de SBCs e na captura e interpretação de tráfego usando Wireshark. Posso enviar meu currículo para avaliarmos a aderência?",
-      "priority": 71,
+      "priority": 91,
       "invite_note": "Oi Thayane, vi a vaga de Operador de Suporte - NOC (Noturno) na IT-ONE e achei que minha experiência com análise de protocolos SIP e RTP pode ser muito útil. Vamos conectar?",
       "outreach_source": "groq"
     },
@@ -936,5 +946,5 @@
       "outreach_source": "groq"
     }
   ],
-  "last_updated": "2026-12-25T17:29:24.454834+00:00"
+  "last_updated": "2026-12-28T21:18:25.657140+00:00"
 }
