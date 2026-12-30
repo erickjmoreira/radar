@@ -1572,7 +1572,7 @@
       "priority_skills": [
         "network"
       ],
-      "last_seen_at": "2026-12-29T18:28:24.295863+00:00",
+      "last_seen_at": "2026-12-30T18:13:55.338768+00:00",
       "verified_at": "2026-12-15T08:10:30.117739+00:00",
       "work_mode": "country_locked"
     },
@@ -2231,7 +2231,7 @@
       ],
       "work_mode": "onsite",
       "last_seen_at": "2026-11-10T18:25:34.629115+00:00",
-      "verified_at": "2026-12-22T17:49:26.885862+00:00"
+      "verified_at": "2026-12-30T18:13:55.345334+00:00"
     },
     {
       "id": "4542a63588b1d8c8",
@@ -2497,138 +2497,6 @@
       "work_mode": "onsite",
       "last_seen_at": "2026-11-12T18:41:42.254936+00:00",
       "verified_at": "2026-12-22T17:49:26.885862+00:00"
-    },
-    {
-      "id": "23978d3f13dfcd51",
-      "title": "Agente de NOC ( 7 *24) - 100% presencial Bogotá",
-      "company": "Unisys",
-      "location": "Bogota, D.C., Distrito Capital de Bogotá - Departamento, Colômbia",
-      "salary": "",
-      "description": "What Success Looks Like In This Role Analista NOC / Monitoring Engineer (24x7) 📍 Ubicación: Bogotá, Colombia 🕒 Modalidad: Presencial / Oficina 📅 Turnos: Operación 24x7 (6 días laborados por 2 días de descanso) ⏳ Jornada: 42 horas semanales Descripción del cargo Buscamos un(a) Analista NOC / Monitoring Engineer para formar parte de nuestro Centro de Operaciones de Red (NOC), responsable del monitoreo continuo de la infraestructura tecnológica y aplicaciones críticas del negocio. La posición tendrá un rol clave en la detección temprana de incidentes, análisis de rendimiento, disponibilidad de servicios y automatización de procesos de monitoreo utilizando herramientas líderes del mercado. La persona seleccionada trabajará en un entorno de operación 24/7 , supervisando servidores, redes, aplicaciones y plataformas empresariales para garantizar altos niveles de disponibilidad y desempeño. Responsabilidades Monitorear de manera proactiva la infraestructura TI, aplicaciones y servicios críticos. Gestionar alertas e incidentes identificados a través de plataformas de observabilidad. Analizar indicadores de disponibilidad, capacidad y desempeño de servidores. Monitorear tiempos de respuesta de aplicaciones y experiencia de usuario. Realizar seguimiento a eventos de red y comunicaciones. Escalar incidentes de acuerdo con los procedimientos establecidos. Generar reportes operativos y métricas de disponibilidad. Identificar tendencias y oportunidades de mejora en la infraestructura. Participar en iniciativas de automatización de procesos mediante herramientas de IA y automatización operativa. Asegurar el cumplimiento de los niveles de servicio (SLA) y buenas prácticas de monitoreo. Requisitos Formación académica Profesional en Ingeniería de Sistemas, Telecomunicaciones, Electrónica, Redes, Informática o carreras afines. Experiencia y conocimientos técnicos Experiencia en monitoreo de infraestructura TI y operaciones NOC. Conocimiento en: Disponibilidad y rendimiento de servidores. Gestión de capacidad y análisis de tendencias. Monitoreo de aplicaciones y servicios. Administración y monitoreo de redes. Switches y componentes de infraestructura de red. Herramientas de observabilidad y monitoreo. You will be successful in this role if you have: Herramientas deseables SolarWinds Dynatrace Datadog Zabbix APM (Application Performance Monitoring) RUM (Real User Monitoring) Monitoreo Sintético (Synthetic Monitoring) Conocimientos adicionales Automatización de procesos operativos. Aplicación de soluciones basadas en Inteligencia Artificial para monitoreo y operaciones. Capacidad de análisis y resolución de incidentes. Orientación al detalle y trabajo bajo esquemas de operación continua. Competencias Análisis y resolución de problemas. Trabajo en equipo. Comunicación efectiva. Gestión de incidentes. Orientación al cliente. Capacidad de priorización. Proactividad y sentido de urgencia. Unisys is proud to be an equal opportunity employer that considers all qualified app",
-      "url": "https://co.linkedin.com/jobs/view/agente-de-noc-7-24-100%25-presencial-bogot%C3%A1-at-unisys-4485619461",
-      "source": "LinkedIn",
-      "published_at": "2026-10-30",
-      "found_at": "2026-11-02T20:37:38.366276+00:00",
-      "score": 40,
-      "score_breakdown": {
-        "skills": 4,
-        "location": 0,
-        "level": 10,
-        "keywords": 10,
-        "salary": 5,
-        "target_company": 0,
-        "priority_skills": 1,
-        "title": 10,
-        "overseas": 0
-      },
-      "skills_match": [
-        "noc",
-        "redes"
-      ],
-      "skills_gap": [
-        "3cx",
-        "active directory",
-        "algar",
-        "algar telecom",
-        "analise de logs",
-        "asterisk",
-        "atendimento tecnico",
-        "avaya",
-        "aws",
-        "azure",
-        "bgp",
-        "broadworks",
-        "call center",
-        "cdr",
-        "cisco",
-        "cloud",
-        "codec",
-        "codecs",
-        "comunicacoes unificadas",
-        "contact center",
-        "cybersecurity",
-        "digitro",
-        "dns",
-        "documentacao tecnica",
-        "e1",
-        "embratel",
-        "firewall",
-        "fortigate",
-        "freeswitch",
-        "g.711",
-        "g.729",
-        "gateway",
-        "gcp",
-        "genesys",
-        "grandstream",
-        "huawei",
-        "intelbras",
-        "ip pbx",
-        "isdn",
-        "khomp",
-        "leucotron",
-        "linux",
-        "mikrotik",
-        "nat",
-        "network",
-        "networking",
-        "nivel 2",
-        "olt",
-        "operadora",
-        "ordem de servico",
-        "pabx",
-        "pabx ip",
-        "qos",
-        "ramais",
-        "ramal",
-        "rede",
-        "rtp",
-        "sbc",
-        "sd-wan",
-        "seguranca da informacao",
-        "session border controller",
-        "sip",
-        "sip trunk",
-        "sql server",
-        "srtp",
-        "stun",
-        "suporte nivel 2",
-        "suporte tecnico",
-        "teams",
-        "tim brasil",
-        "troubleshooting",
-        "turn",
-        "unified communications",
-        "ura",
-        "vlan",
-        "vmware",
-        "voip",
-        "vpn",
-        "webex",
-        "windows server",
-        "wireguard",
-        "wireshark",
-        "yealink",
-        "zoom phone"
-      ],
-      "fit_level": "baixo",
-      "status": "nova",
-      "applied_at": null,
-      "cover_letter": null,
-      "contact_email": null,
-      "recruiter": null,
-      "valid_through": "2026-12-29T22:07:18.000Z",
-      "company_logo": "https://media.licdn.com/dms/image/v2/C4E0BAQGP5PO--smhpQ/company-logo_100_100/company-logo_100_100/0/1669644012632/unisys_logo?e=2147483647&v=beta&t=umb8iP0FSyszRAXDeGsJpUGK6O-4wNFoU_SMGnzdc28",
-      "is_overseas": true,
-      "latam_ok": true,
-      "title_class": "core",
-      "target_company": false,
-      "priority_skills": [
-        "redes"
-      ],
-      "work_mode": "onsite",
-      "last_seen_at": "2026-11-11T18:16:36.079174+00:00",
-      "verified_at": "2026-12-24T17:31:57.794037+00:00"
     },
     {
       "id": "70ecaa805b632f80",
@@ -3154,7 +3022,7 @@
         "network"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-29T18:28:24.295863+00:00",
+      "last_seen_at": "2026-12-30T18:13:55.338768+00:00",
       "verified_at": "2026-12-15T08:10:30.117739+00:00"
     },
     {
@@ -4069,7 +3937,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "",
-      "last_seen_at": "2026-12-29T18:28:24.295863+00:00"
+      "last_seen_at": "2026-12-30T18:13:55.338768+00:00"
     },
     {
       "id": "f7d65c279faad350",
@@ -4458,7 +4326,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-29T18:28:24.295863+00:00"
+      "last_seen_at": "2026-12-30T18:13:55.338768+00:00"
     },
     {
       "id": "fecc9bc9327a9032",
@@ -4851,7 +4719,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-29T18:28:24.295863+00:00"
+      "last_seen_at": "2026-12-30T18:13:55.338768+00:00"
     },
     {
       "id": "3346052889d2db89",
@@ -4982,7 +4850,7 @@
         "network"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-29T18:28:24.295863+00:00"
+      "last_seen_at": "2026-12-30T18:13:55.338768+00:00"
     },
     {
       "id": "4c71b010837d5bb0",
@@ -5500,7 +5368,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "",
-      "last_seen_at": "2026-12-28T21:18:25.630774+00:00"
+      "last_seen_at": "2026-12-30T18:13:55.338768+00:00"
     },
     {
       "id": "e1624f1d7e82107e",
@@ -5637,7 +5505,7 @@
         "network"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-29T18:28:24.295863+00:00"
+      "last_seen_at": "2026-12-30T18:13:55.338768+00:00"
     },
     {
       "id": "87926e93eeec7435",
@@ -6033,7 +5901,7 @@
         "network"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-29T18:28:24.295863+00:00",
+      "last_seen_at": "2026-12-30T18:13:55.338768+00:00",
       "verified_at": "2026-12-22T17:49:26.885862+00:00"
     },
     {
@@ -6163,7 +6031,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-29T18:28:24.295863+00:00"
+      "last_seen_at": "2026-12-30T18:13:55.338768+00:00"
     },
     {
       "id": "6e22754aaeaef483",
@@ -6292,7 +6160,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-29T18:28:24.295863+00:00"
+      "last_seen_at": "2026-12-30T18:13:55.338768+00:00"
     },
     {
       "id": "ef0748ce96ee9a7f",
@@ -6421,7 +6289,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-29T18:28:24.295863+00:00"
+      "last_seen_at": "2026-12-30T18:13:55.338768+00:00"
     },
     {
       "id": "ea7404482dc9f72d",
@@ -6552,7 +6420,7 @@
         "network"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-28T21:18:25.630774+00:00",
+      "last_seen_at": "2026-12-30T18:13:55.338768+00:00",
       "verified_at": "2026-12-17T17:02:43.544902+00:00"
     },
     {
@@ -6945,7 +6813,7 @@
         "redes"
       ],
       "work_mode": "",
-      "last_seen_at": "2026-12-29T18:28:24.295863+00:00"
+      "last_seen_at": "2026-12-30T18:13:55.338768+00:00"
     },
     {
       "id": "dd0d07017d1c1617",
@@ -7206,7 +7074,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "latam",
-      "last_seen_at": "2026-12-29T18:28:24.295863+00:00"
+      "last_seen_at": "2026-12-30T18:13:55.338768+00:00"
     },
     {
       "id": "8605a3ffd7b1f520",
@@ -7467,7 +7335,7 @@
         "network"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-29T18:28:24.295863+00:00"
+      "last_seen_at": "2026-12-30T18:13:55.338768+00:00"
     },
     {
       "id": "94cfe9d2f69a35fe",
@@ -7861,7 +7729,7 @@
         "network"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-29T18:28:24.295863+00:00"
+      "last_seen_at": "2026-12-30T18:13:55.338768+00:00"
     },
     {
       "id": "6acb475b6b0e8b22",
@@ -7990,7 +7858,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-29T18:28:24.295863+00:00"
+      "last_seen_at": "2026-12-30T18:13:55.338768+00:00"
     },
     {
       "id": "84d978de50e38a9a",
@@ -8251,7 +8119,7 @@
         "redes"
       ],
       "work_mode": "",
-      "last_seen_at": "2026-12-29T18:28:24.295863+00:00"
+      "last_seen_at": "2026-12-30T18:13:55.338768+00:00"
     },
     {
       "id": "dfd54a9477d6c78b",
@@ -8380,7 +8248,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-29T18:28:24.295863+00:00"
+      "last_seen_at": "2026-12-30T18:13:55.338768+00:00"
     },
     {
       "id": "e422e0f2f6ed7416",
@@ -8512,7 +8380,7 @@
         "network"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-29T18:28:24.295863+00:00"
+      "last_seen_at": "2026-12-30T18:13:55.338768+00:00"
     },
     {
       "id": "333b78650d7fa47e",
@@ -8643,7 +8511,7 @@
         "unified communications"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-29T18:28:24.295863+00:00"
+      "last_seen_at": "2026-12-30T18:13:55.338768+00:00"
     },
     {
       "id": "6fcf6ebbd508ec94",
@@ -9432,7 +9300,7 @@
         "redes"
       ],
       "work_mode": "",
-      "last_seen_at": "2026-12-28T21:18:25.630774+00:00"
+      "last_seen_at": "2026-12-30T18:13:55.338768+00:00"
     },
     {
       "id": "47b905ab38e3d477",
@@ -9564,7 +9432,7 @@
         "networking"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-29T18:28:24.295863+00:00"
+      "last_seen_at": "2026-12-30T18:13:55.338768+00:00"
     },
     {
       "id": "1bf5017b04ce799c",
@@ -9699,7 +9567,7 @@
         "network"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-29T18:28:24.295863+00:00"
+      "last_seen_at": "2026-12-30T18:13:55.338768+00:00"
     },
     {
       "id": "7cd91230e86f1c76",
@@ -9960,7 +9828,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-29T18:28:24.295863+00:00"
+      "last_seen_at": "2026-12-30T18:13:55.338768+00:00"
     },
     {
       "id": "74d96cb3cd1626ce",
@@ -10352,7 +10220,7 @@
       "target_company": true,
       "priority_skills": [],
       "work_mode": "",
-      "last_seen_at": "2026-12-29T18:28:24.295863+00:00"
+      "last_seen_at": "2026-12-30T18:13:55.338768+00:00"
     },
     {
       "id": "2c2a9dee10c6d399",
@@ -10608,7 +10476,7 @@
       "target_company": true,
       "priority_skills": [],
       "work_mode": "",
-      "last_seen_at": "2026-12-29T18:28:24.295863+00:00"
+      "last_seen_at": "2026-12-30T18:13:55.338768+00:00"
     },
     {
       "id": "fc8e5b53eb28495d",
@@ -10875,7 +10743,7 @@
         "network"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-29T18:28:24.295863+00:00"
+      "last_seen_at": "2026-12-30T18:13:55.338768+00:00"
     },
     {
       "id": "d6993f600a91f0ad",
@@ -11134,7 +11002,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-29T18:28:24.295863+00:00"
+      "last_seen_at": "2026-12-30T18:13:55.338768+00:00"
     },
     {
       "id": "374f5bf92c596a11",
@@ -11391,7 +11259,7 @@
       "target_company": true,
       "priority_skills": [],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-28T21:18:25.630774+00:00"
+      "last_seen_at": "2026-12-30T18:13:55.338768+00:00"
     },
     {
       "id": "0fbc7d6612a1469e",
@@ -11522,7 +11390,7 @@
         "redes"
       ],
       "work_mode": "",
-      "last_seen_at": "2026-12-29T18:28:24.295863+00:00"
+      "last_seen_at": "2026-12-30T18:13:55.338768+00:00"
     },
     {
       "id": "e7e0484761bd6a9a",
@@ -11653,7 +11521,7 @@
         "redes"
       ],
       "work_mode": "",
-      "last_seen_at": "2026-12-29T18:28:24.295863+00:00"
+      "last_seen_at": "2026-12-30T18:13:55.338768+00:00"
     },
     {
       "id": "4406d0ac7eaa6ef1",
@@ -11781,7 +11649,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "",
-      "last_seen_at": "2026-12-28T21:18:25.630774+00:00"
+      "last_seen_at": "2026-12-30T18:13:55.338768+00:00"
     },
     {
       "id": "1166863e41898fe1",
@@ -12179,7 +12047,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-29T18:28:24.295863+00:00"
+      "last_seen_at": "2026-12-30T18:13:55.338768+00:00"
     },
     {
       "id": "374ae5be6bc0d23d",
@@ -13742,7 +13610,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-29T18:28:24.295863+00:00"
+      "last_seen_at": "2026-12-30T18:13:55.338768+00:00"
     },
     {
       "id": "6ea720e15b2f288d",
@@ -13877,10 +13745,139 @@
         "unified communications"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-29T18:28:24.295863+00:00"
+      "last_seen_at": "2026-12-30T18:13:55.338768+00:00"
+    },
+    {
+      "id": "595b9ee05d0754cb",
+      "title": "Analista de NOC",
+      "company": "Jobbol",
+      "location": "Santo Antônio da Patrulha, RS",
+      "salary": "",
+      "description": "",
+      "url": "https://br.linkedin.com/jobs/view/analista-de-noc-at-jobbol-4507093834",
+      "source": "LinkedIn",
+      "published_at": "2026-12-29",
+      "found_at": "2026-12-30T18:13:48.442769+00:00",
+      "score": 29,
+      "score_breakdown": {
+        "skills": 2,
+        "location": 0,
+        "level": 10,
+        "keywords": 2,
+        "salary": 5,
+        "target_company": 0,
+        "priority_skills": 0,
+        "title": 10,
+        "overseas": 0
+      },
+      "skills_match": [
+        "noc"
+      ],
+      "skills_gap": [
+        "3cx",
+        "active directory",
+        "algar",
+        "algar telecom",
+        "analise de logs",
+        "asterisk",
+        "atendimento tecnico",
+        "avaya",
+        "aws",
+        "azure",
+        "bgp",
+        "broadworks",
+        "call center",
+        "cdr",
+        "cisco",
+        "cloud",
+        "codec",
+        "codecs",
+        "comunicacoes unificadas",
+        "contact center",
+        "cybersecurity",
+        "digitro",
+        "dns",
+        "documentacao tecnica",
+        "e1",
+        "embratel",
+        "firewall",
+        "fortigate",
+        "freeswitch",
+        "g.711",
+        "g.729",
+        "gateway",
+        "gcp",
+        "genesys",
+        "grandstream",
+        "huawei",
+        "intelbras",
+        "ip pbx",
+        "isdn",
+        "khomp",
+        "leucotron",
+        "linux",
+        "mikrotik",
+        "nat",
+        "network",
+        "networking",
+        "nivel 2",
+        "olt",
+        "operadora",
+        "ordem de servico",
+        "pabx",
+        "pabx ip",
+        "qos",
+        "ramais",
+        "ramal",
+        "rede",
+        "redes",
+        "rtp",
+        "sbc",
+        "sd-wan",
+        "seguranca da informacao",
+        "session border controller",
+        "sip",
+        "sip trunk",
+        "sql server",
+        "srtp",
+        "stun",
+        "suporte nivel 2",
+        "suporte tecnico",
+        "teams",
+        "tim brasil",
+        "troubleshooting",
+        "turn",
+        "unified communications",
+        "ura",
+        "vlan",
+        "vmware",
+        "voip",
+        "vpn",
+        "webex",
+        "windows server",
+        "wireguard",
+        "wireshark",
+        "yealink",
+        "zoom phone"
+      ],
+      "fit_level": "baixo",
+      "status": "nova",
+      "applied_at": null,
+      "cover_letter": null,
+      "contact_email": null,
+      "recruiter": null,
+      "valid_through": null,
+      "company_logo": "https://media.licdn.com/dms/image/v2/D4D0BAQEUwreILeGS7Q/company-logo_100_100/B4DZ5wJQzAG4AM-/0/1779997937122/jobbol_empregos_logo?e=2147483647&v=beta&t=47i8HzJ8kSKiMu7089w8KVQJJkXRPs0z7qrtMet3AcA",
+      "is_overseas": true,
+      "latam_ok": true,
+      "title_class": "core",
+      "target_company": false,
+      "priority_skills": [],
+      "work_mode": "onsite",
+      "last_seen_at": "2026-12-30T18:13:55.338768+00:00"
     }
   ],
-  "last_updated": "2026-12-29T18:28:26.599363+00:00",
+  "last_updated": "2026-12-30T18:13:56.615873+00:00",
   "stats": {
     "total": 106,
     "alto_fit": 6,
