@@ -393,7 +393,7 @@
         "network"
       ],
       "last_seen_at": "2026-09-25T15:43:53.421941+00:00",
-      "verified_at": "2026-12-22T17:49:26.885862+00:00",
+      "verified_at": "2027-01-01T18:41:36.552991+00:00",
       "work_mode": "country_locked"
     },
     {
@@ -525,7 +525,7 @@
         "sd-wan"
       ],
       "last_seen_at": "2026-10-06T17:02:19.103324+00:00",
-      "verified_at": "2026-12-28T21:18:25.659166+00:00",
+      "verified_at": "2027-01-01T18:41:36.552991+00:00",
       "work_mode": ""
     },
     {
@@ -657,7 +657,7 @@
         "sd-wan"
       ],
       "last_seen_at": "2026-11-16T20:47:18.306761+00:00",
-      "verified_at": "2026-12-28T21:18:25.659166+00:00",
+      "verified_at": "2027-01-01T18:41:36.552991+00:00",
       "work_mode": ""
     },
     {
@@ -788,7 +788,7 @@
         "network"
       ],
       "last_seen_at": "2026-09-28T18:21:57.916502+00:00",
-      "verified_at": "2026-12-25T17:29:24.457058+00:00",
+      "verified_at": "2027-01-01T18:41:36.552991+00:00",
       "work_mode": "onsite"
     },
     {
@@ -919,7 +919,7 @@
         "redes"
       ],
       "last_seen_at": "2026-10-22T15:47:08.625121+00:00",
-      "verified_at": "2026-12-28T21:18:25.659166+00:00",
+      "verified_at": "2027-01-01T18:41:36.552991+00:00",
       "work_mode": ""
     },
     {
@@ -1051,7 +1051,7 @@
       ],
       "last_seen_at": "2026-10-29T17:15:28.731757+00:00",
       "work_mode": "",
-      "verified_at": "2026-12-28T21:18:25.659166+00:00"
+      "verified_at": "2027-01-01T18:41:36.552991+00:00"
     },
     {
       "id": "1492fc5e208eb4c0",
@@ -1443,7 +1443,7 @@
       ],
       "last_seen_at": "2026-11-04T18:23:17.214291+00:00",
       "work_mode": "onsite",
-      "verified_at": "2026-12-25T17:29:24.457058+00:00"
+      "verified_at": "2027-01-01T18:41:36.552991+00:00"
     },
     {
       "id": "97d85a8d75393577",
@@ -2098,7 +2098,7 @@
       ],
       "work_mode": "onsite",
       "last_seen_at": "2026-11-18T19:14:36.710605+00:00",
-      "verified_at": "2026-12-25T17:29:24.457058+00:00"
+      "verified_at": "2027-01-01T18:41:36.552991+00:00"
     },
     {
       "id": "91c598d0b845a213",
@@ -3418,7 +3418,7 @@
       ],
       "work_mode": "",
       "last_seen_at": "2026-12-04T19:33:35.479816+00:00",
-      "verified_at": "2026-12-28T21:18:25.659166+00:00"
+      "verified_at": "2027-01-01T18:41:36.552991+00:00"
     },
     {
       "id": "b995d4214ae56c7c",
@@ -3809,7 +3809,7 @@
       "priority_skills": [],
       "work_mode": "onsite",
       "last_seen_at": "2026-12-10T01:14:38.329296+00:00",
-      "verified_at": "2026-12-28T21:18:25.659166+00:00"
+      "verified_at": "2027-01-01T18:41:36.552991+00:00"
     },
     {
       "id": "02bbce55c6764027",
@@ -4329,142 +4329,6 @@
       "last_seen_at": "2026-12-30T18:13:55.338768+00:00"
     },
     {
-      "id": "fecc9bc9327a9032",
-      "title": "Analista NOC de Telecomunicaciones",
-      "company": "Hitss Colombia",
-      "location": "Bogota, D.C., Distrito Capital de Bogotá - Departamento, Colômbia",
-      "salary": "",
-      "description": "📌 Descripción del Rol Buscamos un(a) Analista NOC de Telecomunicaciones encargado(a) de apoyar la operación, monitoreo y aseguramiento de plataformas y servicios de telecomunicaciones. La persona será responsable de monitorear redes y plataformas tecnológicas, gestionar alarmas e incidentes, realizar diagnósticos iniciales de fallas y brindar soporte técnico, contribuyendo a garantizar la disponibilidad y continuidad de los servicios, así como el cumplimiento de los Acuerdos de Nivel de Servicio (SLA). 🎓 Nivel Académico Profesional en Ingeniería de Sistemas, Electrónica, Telecomunicaciones o carreras afines. ⏳ Experiencia Entre 1 y 3 años de experiencia en operación, monitoreo, soporte o gestión de redes y plataformas de telecomunicaciones. 📘 Conocimientos Requeridos Conocimientos en: Redes móviles 2G, 3G y 4G. Redes HFC, FTTH y fibra óptica. Telefonía fija, televisión y servicios de cable. Redes de transmisión SDH, DWDM y OTN. Redes de datos IP/MPLS, Metro Ethernet y TCP/IP. Monitoreo de infraestructura, gestión y correlación de alarmas. Gestión de incidentes y soporte técnico de primer y segundo nivel. Monitoreo de plataformas y herramientas OSS/NOC (Nokia NetAct, Huawei U2000/M2000, IBM Netcool, SolarWinds o Zabbix). Conocimientos de sistemas operativos Linux y Windows Server. Conocimientos básicos de scripting (Python, Shell o PowerShell). Conocimientos de ITIL. 📍 Ubicación: Bogotá 💼 Contrato: Término indefinido 💰 Salario: A convenir 🕒 Horario: Turnos rotativos 7x24 En nuestro proceso de selección promovemos la igualdad de oportunidades y valoramos la diversidad. Invitamos a todas las personas que cumplan con el perfil a postularse. Si este cargo ha estado tradicionalmente subrepresentado por mujeres. Las invitamos a participar en esta vacante. . Show more Show less",
-      "url": "https://co.linkedin.com/jobs/view/analista-noc-de-telecomunicaciones-at-hitss-colombia-4495413500",
-      "source": "LinkedIn",
-      "published_at": "2026-12-02",
-      "found_at": "2026-12-03T13:03:53.166283+00:00",
-      "score": 46,
-      "score_breakdown": {
-        "skills": 10,
-        "location": 0,
-        "level": 10,
-        "keywords": 10,
-        "salary": 5,
-        "target_company": 0,
-        "priority_skills": 1,
-        "title": 10,
-        "overseas": 0
-      },
-      "skills_match": [
-        "huawei",
-        "linux",
-        "noc",
-        "redes",
-        "windows server"
-      ],
-      "skills_gap": [
-        "3cx",
-        "active directory",
-        "algar",
-        "algar telecom",
-        "analise de logs",
-        "asterisk",
-        "atendimento tecnico",
-        "avaya",
-        "aws",
-        "azure",
-        "bgp",
-        "broadworks",
-        "call center",
-        "cdr",
-        "cisco",
-        "cloud",
-        "codec",
-        "codecs",
-        "comunicacoes unificadas",
-        "contact center",
-        "cybersecurity",
-        "digitro",
-        "dns",
-        "documentacao tecnica",
-        "e1",
-        "embratel",
-        "firewall",
-        "fortigate",
-        "freeswitch",
-        "g.711",
-        "g.729",
-        "gateway",
-        "gcp",
-        "genesys",
-        "grandstream",
-        "intelbras",
-        "ip pbx",
-        "isdn",
-        "khomp",
-        "leucotron",
-        "mikrotik",
-        "nat",
-        "network",
-        "networking",
-        "nivel 2",
-        "olt",
-        "operadora",
-        "ordem de servico",
-        "pabx",
-        "pabx ip",
-        "qos",
-        "ramais",
-        "ramal",
-        "rede",
-        "rtp",
-        "sbc",
-        "sd-wan",
-        "seguranca da informacao",
-        "session border controller",
-        "sip",
-        "sip trunk",
-        "sql server",
-        "srtp",
-        "stun",
-        "suporte nivel 2",
-        "suporte tecnico",
-        "teams",
-        "tim brasil",
-        "troubleshooting",
-        "turn",
-        "unified communications",
-        "ura",
-        "vlan",
-        "vmware",
-        "voip",
-        "vpn",
-        "webex",
-        "wireguard",
-        "wireshark",
-        "yealink",
-        "zoom phone"
-      ],
-      "fit_level": "baixo",
-      "status": "nova",
-      "applied_at": null,
-      "cover_letter": null,
-      "contact_email": null,
-      "recruiter": {
-        "name": "Juan David Tibocha Pulido",
-        "profile_url": "https://co.linkedin.com/in/juan-david-tibocha-pulido-76988a125",
-        "headline": ""
-      },
-      "valid_through": "2027-01-01T17:40:18.000Z",
-      "company_logo": "https://media.licdn.com/dms/image/v2/D4E0BAQGJO9-KdVvKmg/company-logo_100_100/company-logo_100_100/0/1737736097137/hitss_colombia_logo?e=2147483647&v=beta&t=5hJrluPP6jCehNP1fK8VqpounFSvj2o9GVbie8HEkX8",
-      "is_overseas": true,
-      "latam_ok": true,
-      "title_class": "core",
-      "target_company": false,
-      "priority_skills": [
-        "redes"
-      ],
-      "work_mode": "onsite",
-      "last_seen_at": "2026-12-18T16:36:08.516013+00:00",
-      "verified_at": "2026-12-28T21:18:25.659166+00:00"
-    },
-    {
       "id": "982e5fbf08905339",
       "title": "Consultor(a) Técnico Telecomunicações",
       "company": "EY",
@@ -4719,7 +4583,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-31T18:21:32.847035+00:00"
+      "last_seen_at": "2027-01-01T18:41:36.548248+00:00"
     },
     {
       "id": "3346052889d2db89",
@@ -4850,7 +4714,7 @@
         "network"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-30T18:13:55.338768+00:00"
+      "last_seen_at": "2027-01-01T18:41:36.548248+00:00"
     },
     {
       "id": "4c71b010837d5bb0",
@@ -4983,135 +4847,6 @@
       "work_mode": "onsite",
       "last_seen_at": "2026-12-11T04:02:23.391083+00:00",
       "verified_at": "2026-12-22T17:49:26.885862+00:00"
-    },
-    {
-      "id": "694b6375cad28dee",
-      "title": "Analista de Suporte N2",
-      "company": "Jobbol",
-      "location": "Passos, MG",
-      "salary": "",
-      "description": "",
-      "url": "https://br.linkedin.com/jobs/view/analista-de-suporte-n2-at-jobbol-4495119976",
-      "source": "LinkedIn",
-      "published_at": "2026-12-02",
-      "found_at": "2026-12-08T00:13:02.817254+00:00",
-      "score": 45,
-      "score_breakdown": {
-        "skills": 0,
-        "location": 20,
-        "level": 10,
-        "keywords": 0,
-        "salary": 5,
-        "target_company": 0,
-        "priority_skills": 0,
-        "title": 10,
-        "overseas": 0
-      },
-      "skills_match": [],
-      "skills_gap": [
-        "3cx",
-        "active directory",
-        "algar",
-        "algar telecom",
-        "analise de logs",
-        "asterisk",
-        "atendimento tecnico",
-        "avaya",
-        "aws",
-        "azure",
-        "bgp",
-        "broadworks",
-        "call center",
-        "cdr",
-        "cisco",
-        "cloud",
-        "codec",
-        "codecs",
-        "comunicacoes unificadas",
-        "contact center",
-        "cybersecurity",
-        "digitro",
-        "dns",
-        "documentacao tecnica",
-        "e1",
-        "embratel",
-        "firewall",
-        "fortigate",
-        "freeswitch",
-        "g.711",
-        "g.729",
-        "gateway",
-        "gcp",
-        "genesys",
-        "grandstream",
-        "huawei",
-        "intelbras",
-        "ip pbx",
-        "isdn",
-        "khomp",
-        "leucotron",
-        "linux",
-        "mikrotik",
-        "nat",
-        "network",
-        "networking",
-        "nivel 2",
-        "noc",
-        "olt",
-        "operadora",
-        "ordem de servico",
-        "pabx",
-        "pabx ip",
-        "qos",
-        "ramais",
-        "ramal",
-        "rede",
-        "redes",
-        "rtp",
-        "sbc",
-        "sd-wan",
-        "seguranca da informacao",
-        "session border controller",
-        "sip",
-        "sip trunk",
-        "sql server",
-        "srtp",
-        "stun",
-        "suporte nivel 2",
-        "suporte tecnico",
-        "teams",
-        "tim brasil",
-        "troubleshooting",
-        "turn",
-        "unified communications",
-        "ura",
-        "vlan",
-        "vmware",
-        "voip",
-        "vpn",
-        "webex",
-        "windows server",
-        "wireguard",
-        "wireshark",
-        "yealink",
-        "zoom phone"
-      ],
-      "fit_level": "baixo",
-      "status": "nova",
-      "applied_at": null,
-      "cover_letter": null,
-      "contact_email": null,
-      "recruiter": null,
-      "valid_through": "2027-01-01T04:25:59.000Z",
-      "company_logo": "https://media.licdn.com/dms/image/v2/D4D0BAQEUwreILeGS7Q/company-logo_100_100/B4DZ5wJQzAG4AM-/0/1779997937122/jobbol_empregos_logo?e=2147483647&v=beta&t=47i8HzJ8kSKiMu7089w8KVQJJkXRPs0z7qrtMet3AcA",
-      "is_overseas": false,
-      "latam_ok": false,
-      "title_class": "core",
-      "target_company": false,
-      "priority_skills": [],
-      "work_mode": "",
-      "last_seen_at": "2026-12-08T00:14:43.938060+00:00",
-      "verified_at": "2026-12-25T17:29:24.457058+00:00"
     },
     {
       "id": "9b58f3fc2150a586",
@@ -5368,7 +5103,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "",
-      "last_seen_at": "2026-12-30T18:13:55.338768+00:00"
+      "last_seen_at": "2027-01-01T18:41:36.548248+00:00"
     },
     {
       "id": "e1624f1d7e82107e",
@@ -5505,7 +5240,7 @@
         "network"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-30T18:13:55.338768+00:00"
+      "last_seen_at": "2027-01-01T18:41:36.548248+00:00"
     },
     {
       "id": "87926e93eeec7435",
@@ -5637,7 +5372,7 @@
       ],
       "work_mode": "onsite",
       "last_seen_at": "2026-12-22T17:49:26.860444+00:00",
-      "verified_at": "2026-12-29T18:28:24.311197+00:00"
+      "verified_at": "2027-01-01T18:41:36.552991+00:00"
     },
     {
       "id": "6f2bb0661363f00e",
@@ -6160,7 +5895,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-31T18:21:32.847035+00:00"
+      "last_seen_at": "2027-01-01T18:41:36.548248+00:00"
     },
     {
       "id": "ef0748ce96ee9a7f",
@@ -6289,7 +6024,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-30T18:13:55.338768+00:00"
+      "last_seen_at": "2027-01-01T18:41:36.548248+00:00"
     },
     {
       "id": "ea7404482dc9f72d",
@@ -6420,7 +6155,7 @@
         "network"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-30T18:13:55.338768+00:00",
+      "last_seen_at": "2027-01-01T18:41:36.548248+00:00",
       "verified_at": "2026-12-17T17:02:43.544902+00:00"
     },
     {
@@ -6813,7 +6548,7 @@
         "redes"
       ],
       "work_mode": "",
-      "last_seen_at": "2026-12-31T18:21:32.847035+00:00"
+      "last_seen_at": "2027-01-01T18:41:36.548248+00:00"
     },
     {
       "id": "dd0d07017d1c1617",
@@ -7074,7 +6809,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "latam",
-      "last_seen_at": "2026-12-30T18:13:55.338768+00:00"
+      "last_seen_at": "2027-01-01T18:41:36.548248+00:00"
     },
     {
       "id": "8605a3ffd7b1f520",
@@ -7858,7 +7593,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-30T18:13:55.338768+00:00"
+      "last_seen_at": "2027-01-01T18:41:36.548248+00:00"
     },
     {
       "id": "84d978de50e38a9a",
@@ -8511,7 +8246,7 @@
         "unified communications"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-31T18:21:32.847035+00:00"
+      "last_seen_at": "2027-01-01T18:41:36.548248+00:00"
     },
     {
       "id": "6fcf6ebbd508ec94",
@@ -9300,7 +9035,7 @@
         "redes"
       ],
       "work_mode": "",
-      "last_seen_at": "2026-12-30T18:13:55.338768+00:00"
+      "last_seen_at": "2027-01-01T18:41:36.548248+00:00"
     },
     {
       "id": "47b905ab38e3d477",
@@ -9828,7 +9563,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-30T18:13:55.338768+00:00"
+      "last_seen_at": "2027-01-01T18:41:36.548248+00:00"
     },
     {
       "id": "74d96cb3cd1626ce",
@@ -10091,7 +9826,7 @@
         "aws"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-28T21:18:25.630774+00:00"
+      "last_seen_at": "2027-01-01T18:41:36.548248+00:00"
     },
     {
       "id": "47a5e1c6a05d1de2",
@@ -10220,7 +9955,7 @@
       "target_company": true,
       "priority_skills": [],
       "work_mode": "",
-      "last_seen_at": "2026-12-30T18:13:55.338768+00:00"
+      "last_seen_at": "2027-01-01T18:41:36.548248+00:00"
     },
     {
       "id": "2c2a9dee10c6d399",
@@ -10476,7 +10211,7 @@
       "target_company": true,
       "priority_skills": [],
       "work_mode": "",
-      "last_seen_at": "2026-12-30T18:13:55.338768+00:00"
+      "last_seen_at": "2027-01-01T18:41:36.548248+00:00"
     },
     {
       "id": "fc8e5b53eb28495d",
@@ -11002,7 +10737,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-30T18:13:55.338768+00:00"
+      "last_seen_at": "2027-01-01T18:41:36.548248+00:00"
     },
     {
       "id": "374f5bf92c596a11",
@@ -11390,7 +11125,7 @@
         "redes"
       ],
       "work_mode": "",
-      "last_seen_at": "2026-12-31T18:21:32.847035+00:00"
+      "last_seen_at": "2027-01-01T18:41:36.548248+00:00"
     },
     {
       "id": "e7e0484761bd6a9a",
@@ -11649,7 +11384,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "",
-      "last_seen_at": "2026-12-30T18:13:55.338768+00:00"
+      "last_seen_at": "2027-01-01T18:41:36.548248+00:00"
     },
     {
       "id": "1166863e41898fe1",
@@ -12047,7 +11782,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-30T18:13:55.338768+00:00"
+      "last_seen_at": "2027-01-01T18:41:36.548248+00:00"
     },
     {
       "id": "374ae5be6bc0d23d",
@@ -12830,7 +12565,7 @@
         "redes"
       ],
       "work_mode": "",
-      "last_seen_at": "2026-12-31T18:21:32.847035+00:00"
+      "last_seen_at": "2027-01-01T18:41:36.548248+00:00"
     },
     {
       "id": "1b51a2ee75c05c35",
@@ -13874,7 +13609,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-30T18:13:55.338768+00:00"
+      "last_seen_at": "2027-01-01T18:41:36.548248+00:00"
     },
     {
       "id": "b30e521e8d42e7b1",
@@ -14005,7 +13740,7 @@
         "unified communications"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-31T18:21:32.847035+00:00"
+      "last_seen_at": "2027-01-01T18:41:36.548248+00:00"
     },
     {
       "id": "320e6898175c2b2a",
@@ -14262,14 +13997,145 @@
       "priority_skills": [],
       "work_mode": "onsite",
       "last_seen_at": "2026-12-31T18:21:32.847035+00:00"
+    },
+    {
+      "id": "df050d8527c9b5ae",
+      "title": "INST E REP REDES E CABOS TELEFONICOS",
+      "company": "Telemont",
+      "location": "Belo Horizonte, MG",
+      "salary": "",
+      "description": "",
+      "url": "https://br.linkedin.com/jobs/view/inst-e-rep-redes-e-cabos-telefonicos-at-telemont-4504823019",
+      "source": "LinkedIn",
+      "published_at": "2026-12-21",
+      "found_at": "2027-01-01T18:40:58.878469+00:00",
+      "score": 50,
+      "score_breakdown": {
+        "skills": 2,
+        "location": 20,
+        "level": 10,
+        "keywords": 2,
+        "salary": 5,
+        "target_company": 0,
+        "priority_skills": 1,
+        "title": 10,
+        "overseas": 0
+      },
+      "skills_match": [
+        "redes"
+      ],
+      "skills_gap": [
+        "3cx",
+        "active directory",
+        "algar",
+        "algar telecom",
+        "analise de logs",
+        "asterisk",
+        "atendimento tecnico",
+        "avaya",
+        "aws",
+        "azure",
+        "bgp",
+        "broadworks",
+        "call center",
+        "cdr",
+        "cisco",
+        "cloud",
+        "codec",
+        "codecs",
+        "comunicacoes unificadas",
+        "contact center",
+        "cybersecurity",
+        "digitro",
+        "dns",
+        "documentacao tecnica",
+        "e1",
+        "embratel",
+        "firewall",
+        "fortigate",
+        "freeswitch",
+        "g.711",
+        "g.729",
+        "gateway",
+        "gcp",
+        "genesys",
+        "grandstream",
+        "huawei",
+        "intelbras",
+        "ip pbx",
+        "isdn",
+        "khomp",
+        "leucotron",
+        "linux",
+        "mikrotik",
+        "nat",
+        "network",
+        "networking",
+        "nivel 2",
+        "noc",
+        "olt",
+        "operadora",
+        "ordem de servico",
+        "pabx",
+        "pabx ip",
+        "qos",
+        "ramais",
+        "ramal",
+        "rede",
+        "rtp",
+        "sbc",
+        "sd-wan",
+        "seguranca da informacao",
+        "session border controller",
+        "sip",
+        "sip trunk",
+        "sql server",
+        "srtp",
+        "stun",
+        "suporte nivel 2",
+        "suporte tecnico",
+        "teams",
+        "tim brasil",
+        "troubleshooting",
+        "turn",
+        "unified communications",
+        "ura",
+        "vlan",
+        "vmware",
+        "voip",
+        "vpn",
+        "webex",
+        "windows server",
+        "wireguard",
+        "wireshark",
+        "yealink",
+        "zoom phone"
+      ],
+      "fit_level": "medio",
+      "status": "nova",
+      "applied_at": null,
+      "cover_letter": null,
+      "contact_email": null,
+      "recruiter": null,
+      "valid_through": null,
+      "company_logo": "https://media.licdn.com/dms/image/v2/D4D0BAQE1vZZw7WPenQ/company-logo_100_100/B4DZWq7uIDHIAU-/0/1742329537830/telemont_logo?e=2147483647&v=beta&t=9eNA_LUsy_2Vg86QG0lsjMY-zPgA0sFhpAKxGf7HI6E",
+      "is_overseas": false,
+      "latam_ok": false,
+      "title_class": "core",
+      "target_company": false,
+      "priority_skills": [
+        "redes"
+      ],
+      "work_mode": "",
+      "last_seen_at": "2027-01-01T18:41:36.548248+00:00"
     }
   ],
-  "last_updated": "2026-12-31T18:21:33.662856+00:00",
+  "last_updated": "2027-01-01T18:41:39.538969+00:00",
   "stats": {
-    "total": 109,
+    "total": 108,
     "alto_fit": 6,
-    "medio_fit": 17,
-    "baixo_fit": 86,
+    "medio_fit": 18,
+    "baixo_fit": 84,
     "enviadas": 1
   }
 }
